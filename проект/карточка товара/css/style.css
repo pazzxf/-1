@@ -1,0 +1,279 @@
+body {
+    font-family: "Oswald";
+    color: white;
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-family: "Cormorant";
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    background-color: black;
+    gap: 65px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    position: fixed;
+    background-color: black;
+    width: 100%;
+    
+}
+
+.menu img {
+    cursor: pointer;
+}
+
+.menu li {
+    list-style: none;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: #FFFFFF;
+    transition: all 0.3s;
+}
+
+.menu li a:hover {
+    color: #43FFD2;
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+
+.icon-search {
+    display: flex;
+}
+
+.header-tel a{
+    color: #43FFD2;
+    text-decoration: none;
+
+}
+
+.transition a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.transition {
+    padding-top: 200px;
+}
+
+.caard {
+    display: flex;
+}
+
+.cardd h1 {
+    font-size: 40px;
+}
+
+.cardd h2 {
+    color: #43FFD2;
+    font-size: 30px;
+}
+
+.party {
+    text-transform: none;
+}
+
+.back {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.card-text {
+    display: flex;
+    flex-direction: column;
+    margin-left: 31px;
+}
+
+.basket-btn {
+    display: flex;
+    gap: 30px;
+}
+
+.basket-btn button {
+    background-color: initial;
+    color: #FFFFFF;
+    border-color: #FFFFFF;
+    padding: 15px 25px;
+}
+
+.zakaz-dop {
+    display: flex;
+    gap: 30px;
+    align-content: center;
+    text-align: center;
+
+
+}
+
+.additionally {
+    padding-top: 80px;
+}
+
+.additionally h2 {
+    text-align: center;
+    color: #D978AC;
+    text-transform: uppercase;
+}
+
+.section-additionally {
+    background-color: rgba(0, 0, 0, 0.2);  
+    margin: 30px;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+.section-additionally:hover {
+    transform: scale(1.1);
+}
+
+.zakaz-dop h4 {
+    color: #43FFD2;
+}
+
+.zakaz-dop p {
+    color: #FFFFFF;
+}
+
+.br {
+    color:#43FFD2;
+}
+
+.background-img {
+    background-image: url('../img/image 144.png');
+    background-repeat: no-repeat;
+    background-position: right;
+}
+
+.delivery-and-payment {
+    text-align: center;
+    text-transform: uppercase;
+    color: #43FFD2;
+}
+
+#color-hr {
+    border-color: #43FFD2;
+    width: 40%;
+}
+
+.payment h3 {
+    color: #D978AC;
+    text-transform: uppercase;
+
+} 
+
+.payment p {
+    color: #FFFFFF;
+    list-style: disc;
+
+} 
+
+.payment {
+    padding: 10px;
+    line-height: 3cap;
+}
+
+.delivery-payment {
+    text-transform: uppercase;
+}
+
+
+.like h1{
+    color: #43FFD2;
+}
+
+.card {
+    display: flex;
+    overflow: hidden;
+    overflow-x:scroll;
+    width: 100%;
+    transition: transform 0.5s ease;
+}
+
+.product-card {
+    flex: 0 0 28.33%;
+    padding: 20px;
+}
+
+.product-card button{
+    background-color: initial;
+    color: #FFFFFF;
+    border-color: #FFFFFF;
+    padding: 10px 20px;
+    width: 70%;
+    cursor: pointer;
+    transition: all 0.3s;
+
+}
+
+.product-card button:hover {
+    background-color: #43ffd2;
+    color: #040A09;
+    transform: scale(1.05);
+}
+
+footer {
+    display: flex;
+    width: 85%;
+    justify-self: center;
+    align-items: flex-start;
+    text-transform: uppercase;
+    padding-top: 60px;
+}
+
+.footer p {
+    font-size: 12px;
+}
+
+.footer li {
+    list-style: none;
+}
+
+.footer li a {
+    text-decoration: none;
+}
+
+.four {
+    line-height: 6ch;
+}
+
+.cat {
+    color:#43FFD2;
+    font-size: 14px;
+}
+
+.a {
+    color: #FFFFFF;
+    font-size: 12px;
+}
+
+.icon-footer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+
+
+

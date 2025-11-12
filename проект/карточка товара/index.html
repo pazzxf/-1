@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка товара</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+</head>
+<body>
+    
+    <header>
+
+        <div class="container header">
+            <nav>
+            <ul class="menu">
+                <img src="img/Group 33721.png" alt="">
+                <li><a href="/проект/главная/index.html">ГЛАВНАЯ</a></li>
+                <li><a href="/проект/каталог/index.html">КАТАЛОГ</a></li>
+                <li><a href="/проект/оформление заказа/index.html">ОФОРМЛЕНИЕ ЗАКАЗА</a></li>
+                <li><a href="/проект/контакты/index.html">КОНТАКТЫ</a></li>
+
+                <div class="icon-search">
+                   <img src="img/icon/ph_magnifying-glass-thin.svg" alt="">
+                   <li><a href="">ПОИСК</a></li> 
+                </div>
+                
+                <div class="icon-inst">
+                    <a href=""><img src="img/Group 2.svg" alt=""></a>
+                    <a href=""><img src="img/Group 3.svg" alt=""></a>
+                    <a href=""><img src="img/Group 4.svg" alt=""></a>           
+                </div>
+                
+
+                <div class="header-tel">
+                   <img src="img/icon/mdi-light_phone.svg" alt="">
+                   <a href="tel:+375 (29) 113-69-69">+375 (29) 113-69-69</a> 
+                </div>
+                <img src="img/icon/ph_handbag-thin.svg" alt="">
+                
+            </ul>
+            </nav>
+        </div>
+        
+
+        
+        
+    </header>
+
+    <main>
+
+        <div class="transition container">
+            <a href="/проект/главная/index.html">Главная</a> &#8260; <a href="/проект/каталог/index.html">Каталог букетов</a> &#8260; <a href=""> Рубиновые искры</a> 
+        </div>
+
+        <div id="app" class="caard container">
+        <div>
+            <img src="img/Group 33722.png" alt="">
+        </div>
+
+        <div class="card-text">
+            <div class="back">
+                <img src="img/icon/mdi-light_chevron-up.svg" alt="">
+                <a class="back" href="">Назад</a>
+            </div>
+
+            <div class="cardd">
+                <h1>РУБИНОВЫЕ ИСКРЫ</h1>
+                <h2>167.00 ₽</h2>
+                <h3><b>Состав:</b> Гвоздика (Диантус), Леукодендрон, Леукоспермум (Нутан), Лотос, Роза</h3>
+                <h4>Завораживающая глубина ваших чувств передана огненными красками этого букета</h4>
+                <p class="party"><b>Категории:</b>  8 марта, Букет на 14 февраля, Букет на праздник, Букеты цветов на День рождения, Композиции из цветов, Композиции из цветов в коробке</p>
+                <p><b>Метки:</b> Для начальника, Мужские букеты</p>
+            </div>
+
+            <div class="basket-btn">
+                <a href=""><button>В корзине {{cart}}</button></a>
+                <div class="counter">
+                    <button class="decrease" @click="decrement">-</button>
+                    <button class="increase" @click="increment">+</button>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+
+        <div class="container additionally">
+            <h2>Дополнительно к заказу:</h2>
+
+            <div class="zakaz-dop">
+                <div class="section-additionally">
+                    <img src="img/icon/Ellipse 53.svg" alt="">
+                    <h4>Удобрения для срезанных цветов</h4>
+                    <p>При указании об этом в пожеланиях<br> к букету, мы приложим пакетик<br> удобрения для вас</p>
+                </div>
+
+                <div class="section-additionally">
+                    <img src="img/icon/Ellipse 53.svg" alt="">
+                    <h4>подпишем открытку</h4>
+                    <p>В пожеланиях к букету укажите<br> текст, какой хотите разместить и<br> выберите на сайте саму открытку</p>
+                </div>
+
+                <div class="section-additionally">
+                    <img src="img/icon/Ellipse 53.svg" alt="">
+                    <h4>Фото букета перед отправкой</h4>
+                    <p>В примечании к заказу укажите<br> об этом и мы отправим фото<br> готового букета перед доставкой. <br>В праздничные дни в связи <br>с большой загруженностью такой<br> возможности нет</p>
+                </div>
+
+                <div class="section-additionally">
+                    <img src="img/icon/Ellipse 53.svg" alt="">
+                    <h4>Букет-сюрприз</h4>
+                    <p>Если хотите, чтобы получатель<br> не знал, что ему вручат а также<br> от кого, то укажите об этом<br> в примечании к заказу</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="background-img">
+            <div class="container delivery-payment">
+                <div class="delivery-and-payment">
+                    <h2>доставка и оплата</h2>
+                    <hr id="color-hr">
+                </div>
+
+                <nav>
+                    <ul class="payment ">
+                        <h3>Способы оплаты:</h3>
+                        <li>БАНКОВСКОЙ КАРТОЙ ПРИ ОФОРМЛЕНИИ ЗАКАЗА ЧЕРЕЗ САЙТ</li>
+                        <li>НАЛИЧНЫМИ ИЛИ БАНКОВСКОЙ КАРТОЙ ПРИ САМОВЫВОЗЕ</li>
+                        <li>НАЛИЧНЫМИ ПРИ ДОСТАВКЕ КУРЬЕРОМ</li>
+                        <li>КРИПТОВАЛЮТОЙ ОНЛАЙН</li>
+                    </ul>
+                </nav>
+
+                <nav>
+                    <ul class="payment">
+                        <h3>стоимость доставки:</h3>
+                        <li><b>Бесплатно</b> – при заказе на сумму <b style="color: #43FFD2;">от 90 рублей</b></li>
+                        <li><b>10 рублей</b> – при заказе на сумму <b style="color: #43FFD2;">менее 90 рублей</b></li>
+                        <li>Возможность, сроки и стоимость доставки за пределы МКАД, доставки в ночное <br>время, праздники <b style="color: #43FFD2;">оговариваются с менеджером</b></li>
+                        <li>Так же вы можете забрать ваш заказ самостоятельно по адресу: </li>
+                        <h4 style="color: #43FFD2;">г. Минск, ул. Тимирязева д. 67, комн. 112 ежедневно с 10.00 до 21.00</h4>
+                    </ul>
+                </nav>
+
+                <div class="payment">
+                    <h3>Условия доставки:</h3>
+                    <h4>Доставка осуществляется по городу Минску в пределах МКАД <b style="color: #43FFD2;">в любой день с 09.00 до 22.00. </b><br>Доставка в ночное время осуществляется по договоренности с оператором</h4>
+                </div>
+            </div> 
+        </div>
+        
+
+        <div class="container like">
+            <h1>вам может понравиться:</h1>
+
+            <div class="card">
+                <div class="product-card">
+                    <img src="img/image 1411.png" alt="">
+                    <h2>лучший день</h2>
+                    <p>167.00 ₽</p>
+                    <a href=""><button>В корзину</button></a>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/image 142.png" alt="">
+                    <h2>лучший день</h2>
+                    <p>167.00 ₽</p>
+                    <a href=""><button>В корзину</button></a>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/image 143.png" alt="">
+                    <h2>лучший день</h2>
+                    <p>167.00 ₽</p>
+                    <a href=""><button>В корзину</button></a>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/image 141.png" alt="">
+                    <h2>лучший день</h2>
+                    <p>167.00 ₽</p>
+                    <a href=""><button>В корзину</button></a>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/image 141.png" alt="">
+                    <h2>лучший день</h2>
+                    <p>167.00 ₽</p>
+                    <a href=""><button>В корзину</button></a>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="container">
+                <nav class="footer">
+                    <ul>
+                        <img src="img/Group 33721.png" alt="">
+                        <li><a class="cat" href="">РЕКВИЗИТЫ</a></li>
+                        <p>ООО «Ловефлове» 220035, Республика<br> Беларусь, г. Минск, ул. Тимирязева д. 67,<br> комн. 112 (пом.11) УНП 193263781, р/с<br> BY55MTBK30120001093300096372 ЗАО<br> «МТБанк», БИК MTBKBY22 220007, г. Минск,<br> улица Толстого</p>
+                    </ul>
+                </nav>
+            </div>
+    
+            <div class="container">
+                <nav class="footer">
+                    <ul>
+                        <li><a class="cat" href="">Каталог</a></li>
+                        <li><a class="a" href="">Популярное</a></li>
+                        <li><a class="a" href="">Сухоцветы</a></li>
+                        <li><a class="a" href="">Букеты роз</a></li>
+                        <li><a class="a" href="">Композиции из цветов</a></li>
+                        <li><a class="a" href="">Индивидуальный букет</a></li>
+                        <li><a class="a" href="">Букет на праздник</a></li>
+                        <li><a class="a" href="">Упаковка подарков</a></li>
+                        <li><a class="a" href="">Шары</a></li>
+                        <li><a class="a" href="">Открытки</a></li>
+                        <li><a class="a" href="">Конверты</a></li>
+                    </ul>
+                </nav>
+            </div>
+    
+            <div class="container">
+                <nav class="footer">
+                    <ul>
+                        <li><a class="cat" href="">Букет</a></li>
+                        <li><a class="a" href="">Для девушки</a></li>
+                        <li><a class="a" href="">Для мужчины</a></li>
+                        <li><a class="a" href="">Для жены</a></li>
+                        <li><a class="a" href="">Для коллеги</a></li>
+                        <li><a class="a" href="">Для мамы</a></li>
+                        <li><a class="a" href="">Для начальника</a></li>
+                        <li><a class="a" href="">Для дочки</a></li>
+                        <li><a class="a" href="">Для детей</a></li>
+                        <li><a class="a" href="">Для женщины</a></li>
+                    </ul>
+                </nav>
+            </div>
+    
+            <div class="container">
+                <nav class="footer four">
+                    <ul>
+                        <li><a class="cat" href="">Каталог</a></li>
+                        <li><a class="cat" href="">Оформление заказа</a></li>
+                        <li><a class="cat" href="">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+            </div>
+    
+            <div class="container">
+                <nav class="footer">
+                    <ul>
+                        <li><a class="cat" href="">zakaz@loverflower.by</a></li>
+                        <p>Доставка 24/7 по договоренности с оператором</p>
+                    </ul>
+    
+                    <ul>
+                        <li><a class="cat" href="">ул. Тимирязева 67</a></li>
+                        <p>10:00 до 21:00 <br>без выходных</p>
+                    </ul>
+    
+                    <ul>
+                        <li><a class="cat" href="">+375 (29) 113-69-69</a></li>
+                        <p>прием звонков круглосуточно</p>
+                    </ul>
+    
+                    <div class="icon-footer">
+                        <a href=""><img src="img/Group 2.svg" alt=""></a>
+                        <a href=""><img src="img/Group 3.svg" alt=""></a>
+                        <a href=""><img src="img/Group 4.svg" alt=""></a>
+                    </div>
+                    
+                </nav>     
+                
+            </div>
+        </footer>
+            
+            
+
+
+        
+        
+        
+    </main>
+
+    <script src="js/index.js"></script>
+
+</body>
+</html>

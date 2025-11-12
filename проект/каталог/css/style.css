@@ -1,0 +1,261 @@
+body {
+    font-family: "Oswald";
+    color: white;
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-family: "Cormorant";
+}
+
+.container {
+    width: 70%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    background-color: black;
+    gap: 80px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    position: fixed;
+    background-color: black;
+    width: 100%;
+    
+}
+
+.menu img {
+    cursor: pointer;
+}
+
+.menu li {
+    list-style: none;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: #FFFFFF;
+    transition: all 0.3s;
+}
+
+.menu li a:hover {
+    color: #43FFD2;
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+
+.icon-search {
+    display: flex;
+}
+
+.header-tel a{
+    color: #43FFD2;
+    text-decoration: none;
+
+}
+
+.transition a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.transition {
+    padding-top: 200px;
+}
+
+
+.category {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 20px;
+    width: 70%;
+    margin: 0 auto;
+}
+
+.background-catalog2 {
+    background-image: url('../img/image 129.png');
+    background-position: right;
+    background-repeat: no-repeat;
+
+}
+
+.headlines h1 {
+    font-size: 70px;
+}
+
+.category {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 50px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.row button {
+    background-color: transparent;
+    border: 1px solid #FFFFFF;
+    border-radius: 30px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    flex-grow: 1;
+    text-align: center;
+    padding: 15px;
+}
+
+.row button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.background-catalog {
+    background-color:#000;
+    background-image: url('../img/image 128.png');
+    background-repeat: no-repeat;
+    
+}
+
+.sort {
+    display: flex;
+    padding-top: 70px;
+}
+
+
+
+.chekbox h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.chekbox ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.chekbox li {
+    margin-bottom: 5px;
+}
+
+.chekbox input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.chekbox button {
+    color:#FFFFFF;
+    border-color: #FFFFFF;
+    background-color: initial;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+}
+
+
+.catalog-card h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.catalog-card p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.catalog-card button {
+    color:#FFFFFF;
+    border-color: #FFFFFF;
+    background-color: initial;
+    width: 100%;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+
+.catalog-card-btn button {
+    transition: all 0.3s;
+}
+
+.catalog-card-btn button:hover {
+    background-color: #43ffd2;
+    color: #040A09;
+    transform: scale(1.05);
+}
+
+.sort-one {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    margin: 50px;
+    
+}
+
+
+footer {
+    display: flex;
+    width: 70%;
+    justify-self: center;
+    align-items: flex-start;
+    text-transform: uppercase;
+}
+
+.footer p {
+    font-size: 12px;
+}
+
+.footer li {
+    list-style: none;
+}
+
+.footer li a {
+    text-decoration: none;
+}
+
+.four {
+    line-height: 6ch;
+}
+
+.cat {
+    color:#43FFD2;
+    font-size: 14px;
+}
+
+.a {
+    color: #FFFFFF;
+    font-size: 12px;
+}
+
+.icon-footer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+
+
+
+

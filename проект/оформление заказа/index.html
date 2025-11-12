@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление заказа</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+
+        <div class="container header">
+            <nav>
+            <ul class="menu">
+                <img src="img/Group 33721.png" alt="">
+                <li><a href="/проект/главная/index.html">ГЛАВНАЯ</a></li>
+                <li><a href="/проект/каталог/index.html">КАТАЛОГ</a></li>
+                <li><a href="/проект/контакты/index.html">КОНТАКТЫ</a></li>
+
+                <div class="icon-search">
+                   <img src="img/icon/ph_magnifying-glass-thin.svg" alt="">
+                   <li><a href="">ПОИСК</a></li> 
+                </div>
+                
+                <div class="icon-inst">
+                    <a href=""><img src="img/Group 2.svg" alt=""></a>
+                    <a href=""><img src="img/Group 3.svg" alt=""></a>
+                    <a href=""><img src="img/Group 4.svg" alt=""></a>           
+                </div>
+                
+
+                <div class="header-tel">
+                   <img src="img/icon/mdi-light_phone.svg" alt="">
+                   <a href="tel:+375 (29) 113-69-69">+375 (29) 113-69-69</a> 
+                </div>
+                <img src="img/icon/ph_handbag-thin.svg" alt="">
+                
+            </ul>
+            </nav>
+        </div>
+        
+    </header>
+
+    <main>
+
+        <div  class="making-an-order">
+            <div class="making-an-order2">
+                <div class="transition container">
+                    <a href="/проект/главная/index.html">Главная</a> &#8260; <a href="">Оформление заказа</a>
+                </div>
+
+                <div class="container">
+                    <div class="heading">
+                        <h1>оформление</h1>
+                        <h1>заказа</h1>
+
+                        <h3>Оформление заказа</h3>
+                        <h4>Контактные данные</h4>
+                    </div> 
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="form-container container">
+        <div class="form">
+            <div class="form-group">
+                <label for="name">Ваше имя*</label>
+                <input type="text" id="name" placeholder="Введите ваше имя">
+            </div>
+            <div class="form-group">
+                <label for="phone">Ваш телефон*</label>
+                <input type="tel" id="phone" placeholder="+7 (___) ___-__-__">
+            </div>
+            <div class="form-group">
+                <label for="email">Ваш e-mail*</label>
+                <input type="email" id="email" placeholder="Введите вашу почту">
+            </div>
+            <div class="form-group">
+                <label for="recipient-phone">Телефон получателя (необязательно)</label>
+                <input type="tel" id="recipient-phone" placeholder="+7 (___) ___-__-__">
+            </div>
+            <div class="form-group">
+                <label for="recipient-name">Имя получателя (необязательно)</label>
+                <input type="text" id="recipient-name" placeholder="Введите имя получателя">
+            </div>
+            <div class="form-group">
+                <label for="comments">Комментарий к заказу</label>
+                <textarea id="comments" placeholder="Примечания к вашему заказу, особые пожелания отделу доставки"></textarea>
+            </div>
+
+            <h2>ДОСТАВКА</h2>
+            <div class="radio-group">
+                <input type="radio" id="self-pickup" name="delivery" value="self-pickup">
+                <label for="self-pickup">САМОВЫВОЗ</label>
+                <input type="radio" id="courier" name="delivery" value="courier" checked>
+                <label for="courier">ДОСТАВКА КУРЬЕРОМ</label>
+            </div>
+            <div class="form-group">
+                <label for="city">Город*</label>
+                <select id="city">
+                    <option value="">Выберите город</option>
+                    <option value="moscow">Москва</option>
+                    <option value="spb">Санкт-Петербург</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="street">Улица*</label>
+                <input type="text" id="street" placeholder="Введите улицу">
+            </div>
+            <div class="form-group">
+                <label for="house">Дом</label>
+                <input type="text" id="house" placeholder="Дом">
+            </div>
+            <div class="form-group">
+                <label for="apartment">Кв/офис</label>
+                <input type="text" id="apartment" placeholder="Кв/офис">
+            </div>
+            <div class="form-group">
+                <label for="time">Время доставки</label>
+                <input type="text" id="time" placeholder="____">
+            </div>
+            <div class="form-group">
+                <label for="cost">Стоимость доставки</label>
+                <input type="text" id="cost" placeholder="0 р">
+            </div>
+        </div>      
+        </div>      
+    </div>
+
+    <div class="payment container">
+        <h2>ОПЛАТА</h2>
+        <div class="payment-methods">
+            <input type="radio" id="bank-card" name="payment" value="bank-card" checked>
+            <label for="bank-card">БАНКОВСКАЯ КАРТА</label>
+            <input type="radio" id="cash" name="payment" value="cash">
+            <label for="cash">НАЛИЧНЫМИ</label>
+            <input type="radio" id="apple-pay" name="payment" value="apple-pay">
+            <label for="apple-pay">APPLE PAY</label>
+            <input type="radio" id="google-pay" name="payment" value="google-pay">
+            <label for="google-pay">GOOGLE PAY</label>
+            <input type="radio" id="crypto" name="payment" value="crypto">
+            <label for="crypto">КРИПТОВАЛЮТА</label>
+            <input type="radio" id="account" name="payment" value="account">
+            <label for="account">С РАСЧЕТНОГО СЧЕТА</label>
+        </div>
+    </div>
+    <div class="total container">
+        <h3>ОБЩАЯ СУММА ЗАКАЗА</h3>
+        <div class="total-info">
+            <div class="total-amount">334.00 Р</div>
+            <div class="discount">СКИДКА = 0 Р</div>
+            <div class="delivery">ДОСТАВКА = 0 Р</div>
+        </div>
+        <button class="pay">К ОПЛАТЕ</button>
+        <p>Нажимая на кнопку "К оплате", я даю свое согласие на обработку<br> персональных данных, в соответствии <a class="confidentiality" href="">с Политикой конфиденциальности,</a> <br>а так же ознакомлен с условиями оплаты и доставки</p>
+    </div>
+        
+
+        
+        
+        
+    </main>
+    
+    <footer>
+        <div class="container">
+            <nav class="footer">
+                <ul>
+                    <img src="img/Group 33721.png" alt="">
+                    <li><a class="cat" href="">РЕКВИЗИТЫ</a></li>
+                    <p>ООО «Ловефлове» 220035, Республика<br> Беларусь, г. Минск, ул. Тимирязева д. 67,<br> комн. 112 (пом.11) УНП 193263781, р/с<br> BY55MTBK30120001093300096372 ЗАО<br> «МТБанк», БИК MTBKBY22 220007, г. Минск,<br> улица Толстого</p>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="container">
+            <nav class="footer">
+                <ul>
+                    <li><a class="cat" href="">Каталог</a></li>
+                    <li><a class="a" href="">Популярное</a></li>
+                    <li><a class="a" href="">Сухоцветы</a></li>
+                    <li><a class="a" href="">Букеты роз</a></li>
+                    <li><a class="a" href="">Композиции из цветов</a></li>
+                    <li><a class="a" href="">Индивидуальный букет</a></li>
+                    <li><a class="a" href="">Букет на праздник</a></li>
+                    <li><a class="a" href="">Упаковка подарков</a></li>
+                    <li><a class="a" href="">Шары</a></li>
+                    <li><a class="a" href="">Открытки</a></li>
+                    <li><a class="a" href="">Конверты</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="container">
+            <nav class="footer">
+                <ul>
+                    <li><a class="cat" href="">Букет</a></li>
+                    <li><a class="a" href="">Для девушки</a></li>
+                    <li><a class="a" href="">Для мужчины</a></li>
+                    <li><a class="a" href="">Для жены</a></li>
+                    <li><a class="a" href="">Для коллеги</a></li>
+                    <li><a class="a" href="">Для мамы</a></li>
+                    <li><a class="a" href="">Для начальника</a></li>
+                    <li><a class="a" href="">Для дочки</a></li>
+                    <li><a class="a" href="">Для детей</a></li>
+                    <li><a class="a" href="">Для женщины</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="container">
+            <nav class="footer four">
+                <ul>
+                    <li><a class="cat" href="">Каталог</a></li>
+                    <li><a class="cat" href="">Оформление заказа</a></li>
+                    <li><a class="cat" href="">Контакты</a></li>
+                </ul>
+            </nav>
+            
+        </div>
+
+        <div class="container">
+            <nav class="footer">
+                <ul>
+                    <li><a class="cat" href="">zakaz@loverflower.by</a></li>
+                    <p>Доставка 24/7 по договоренности с оператором</p>
+                </ul>
+
+                <ul>
+                    <li><a class="cat" href="">ул. Тимирязева 67</a></li>
+                    <p>10:00 до 21:00 <br>без выходных</p>
+                </ul>
+
+                <ul>
+                    <li><a class="cat" href="">+375 (29) 113-69-69</a></li>
+                    <p>прием звонков круглосуточно</p>
+                </ul>
+
+                <div class="icon-footer">
+                    <a href=""><img src="img/Group 2.svg" alt=""></a>
+                    <a href=""><img src="img/Group 3.svg" alt=""></a>
+                    <a href=""><img src="img/Group 4.svg" alt=""></a>
+                </div>
+                
+            </nav>     
+            
+        </div>
+    </footer>
+</body>
+</html>

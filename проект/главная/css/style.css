@@ -1,0 +1,506 @@
+body {
+    font-family: "Oswald";
+    color: white;
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-family: "Cormorant";
+}
+
+.container {
+    width: 70%;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+.lover-flower-img {
+    background-image: url('../img/image 101.png');
+    background-repeat: no-repeat;
+
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    background-color: black;
+    gap: 80px;
+}
+
+.menu img {
+    cursor: pointer;
+}
+
+.menu li a {
+    transition: all 0.3s;
+}
+
+.menu li {
+    list-style: none;
+}
+
+.menu li a:hover {
+    color: #43FFD2;
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    background-color: black;
+    width: 100%;
+    
+}
+
+
+.catalog-block {
+    position: relative;
+}
+
+.catalog-card-1 {
+    right: 0;
+    margin-left: 100px;
+    top: 200px;
+    width: 445px;
+    transition: transform 0.3s ease;
+}
+
+.catalog-card-1:hover {
+    transform: scale(1.1);
+}
+
+.catalog-card-2 {
+    left: 0;
+    width: 540px;
+    top: 500px;
+    transition: transform 0.3s ease;
+}
+
+.catalog-card-2:hover {
+    transform: scale(1.1);
+}
+
+.catalog-card-3 {
+    right: 0;
+    width: 540px;
+    top: 500px;
+    margin-left: 400px;
+    transition: transform 0.3s ease;
+}
+
+.catalog-card-3:hover {
+    transform: scale(1.1);
+}
+
+.catalog-title {
+    padding-top: 100px;
+    width: 600px;
+}
+
+.catalog-title h2 {
+    font-size: 100px;
+    line-height: 100px;
+    color: #fff;
+    font-family: "Cormorant";
+    font-weight: 400;
+}
+
+.catalog-cards h3 {
+    color: #43ffd2;
+    font-size: 30px;
+}
+
+.catalog-cards ul {
+    margin-top: 10px;
+    margin-bottom: 24px;
+}
+
+.catalog-card-1 ul li a, .catalog-card-2 ul li a, .catalog-card-3 ul li a {
+    position: static;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.catalog-cards ul li a:hover {
+    text-decoration: underline;
+    color: #d978ac;
+}
+
+.catalog-cards ul li {
+    list-style: none;
+}
+
+.catalog-cards a {
+    color: #d978ac;
+    font-size: 12px;
+    font-weight: 700;
+    position: absolute;
+    right: 30px;
+    bottom: 30px;
+}
+
+.catalog-card-1, .catalog-card-2, .catalog-card-3 {
+    border: #00000033 1px solid;
+    border-radius: 20px;
+    background-color: #00000033;
+    padding: 30px 30px 30px 50px;
+    position: absolute;
+}
+
+.popular-bouquetss {
+    padding-top: 250px;
+}
+
+.popular-bouquetss h1 {
+    font-size: 70px;
+}
+
+
+.menu li {
+    list-style: none;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.icon-search {
+    display: flex;
+}
+
+.header-tel a{
+    color: #43FFD2;
+    text-decoration: none;
+
+}
+
+.lover-flower {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.lover-flower h1 {
+    font-size: 150px;
+    margin: 0;
+    font-weight: lighter;
+}
+
+.lover-flower a {
+    font-size: 12px;
+    background-color: #43FFD2;
+    color: #000;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.lover-flower-img {
+    padding-top: 130px;
+}
+
+.view-the-catalog {
+    padding-top: 47px;
+    
+}
+
+.view-the-catalog a {
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.view-the-catalog a:hover {
+    background-color: #7D2253;
+    cursor: pointer;
+    color: #FFFFFF;
+    transform: scale(1.1);
+}
+
+.email-street {
+    display: flex;
+    gap: 50px;
+    margin-top: 80px;
+    padding-top: 60px;
+    width: 70%;
+}
+
+.email-street h4 {
+    font-size: 14px;
+    color: #43FFD2;
+}
+
+.email-street p {
+    font-size: 10px;
+}
+
+.icon-inst {
+    display: flex;
+    gap: 15px;
+}
+
+.zakaz {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: right;
+}
+
+.zakaz p{
+    width: 60%;
+    height: 120px;
+}
+
+.zakaz h3 {
+    color: #d978ac;
+}
+
+.steps {
+    display: flex;
+    flex-direction: row;
+    align-self: baseline;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+}
+
+.back {
+    background-image: url('../img/image 122.png');
+    background-position: left;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.how h1{
+    font-size: 70px;
+}
+
+.background-img-questions {
+    background-image: url('../img/image 123.png');
+    background-repeat: no-repeat;
+    background-position: left;
+}
+
+.headlines {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.questions {
+    background-color: #0F2222;
+}
+
+.questions h1 {
+    font-size: 70px;
+}
+
+.form {
+
+    padding-bottom: 90px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form a {
+    color: #d978ac;
+}
+
+.input-container {
+    margin-bottom: 20px;
+}
+
+input, textarea {
+    width: 50%;
+    padding: 10px;
+    border: 2px solid #43FFD2;
+    background-color: transparent;
+    color: #fff;
+    font-size: 16px;
+}
+
+.input-container input::placeholder, .input-container textarea::placeholder {
+    color: #395959;
+}
+
+textarea {
+    height: 100px;
+}
+
+.submit-button {
+    width: 25%;
+    padding: 10px;
+    background-color: #43FFD2;
+    color: #000;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #7D2253;
+    cursor: pointer;
+    color: #FFFFFF;
+    transform: scale(1.05);
+}
+
+.disclaimer {
+    margin-top: 20px;
+    font-size: 12px;
+    text-transform: none;
+}
+
+.catalog-title h2 {
+    font-size: 50px;
+}
+
+.catalog-desc p {
+    font-size: 20px;
+}
+
+.catalog-block {
+    text-transform: uppercase;
+}
+
+.catalog-card-1 {
+    right: 0;
+    top: 200px;
+    width: 445px;
+}
+
+.popular-bouquets {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 100px;
+}
+
+.popular-bouquets-btn {
+    border-color: #FFFFFF;
+    background-color: initial;
+    color: #FFFFFF;
+    padding: 15px 80px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.popular-bouquets-btn:hover {
+    background-color: #43ffd2;
+    color: #040A09;
+    transform: scale(1.1);
+}
+
+.popular-bouquets-img {
+    transition: 0.3s;
+}
+
+.popular-bouquets-img:hover {
+    transform: scale(1.05);
+}
+
+.catalog-a a {
+    color: #d978ac;
+}
+
+.about-us {
+    padding: 40px;
+}
+
+.about h1{
+    font-size: 70px;
+
+}
+
+.about h2 {
+    font-size: 40px;
+    color: #43FFD2;
+}
+
+.about-us-h3 {
+    display: flex;
+    text-transform: uppercase;
+}
+
+.about-us-p {
+    display: flex;
+}
+
+footer {
+    display: flex;
+    width: 70%;
+    justify-self: center;
+    align-items: flex-start;
+    text-transform: uppercase;
+}
+
+.footer p {
+    font-size: 12px;
+}
+
+.footer li {
+    list-style: none;
+}
+
+.footer li a {
+    text-decoration: none;
+}
+
+.four {
+    line-height: 6ch;
+}
+
+.cat {
+    color:#43FFD2;
+    font-size: 14px;
+}
+
+.a {
+    color: #FFFFFF;
+    font-size: 12px;
+}
+
+.icon-footer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+.slides {
+    display: flex;
+    overflow: hidden;
+    overflow-x:scroll;
+    width: 100%;
+    transition: transform 0.5s ease;
+}
+
+.slide {
+    flex: 0 0 28.33%;
+    padding: 20px;
+}
+
+.slide img {
+    width: 100%;
+    height: auto;
+}
+
+.slide p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+
